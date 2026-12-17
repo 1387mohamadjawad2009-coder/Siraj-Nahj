@@ -1,0 +1,30 @@
+{
+  "project": "NOOR HAFEZ NAHJ",
+  "version": "1.0.0",
+  "target_platforms": [
+    "Android",
+    "Windows"
+  ],
+  "main_content_section": "نهج‌البلاغه",
+  "generated_files": [
+    ".github/ISSUE_TEMPLATE/bug_report.md",
+    ".github/workflows/android.yml",
+    ".github/workflows/windows.yml",
+    ".gitignore",
+    "CHANGELOG.md",
+    "CONTENT-LICENSE.md",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "README.md",
+    "SECURITY.md",
+    "analysis_options.yaml",
+    "assets/data/nahj.json",
+    "lib/main.dart",
+    "lib/src/controller.dart",
+    "lib/src/local_store.dart",
+    "lib/src/models.dart",
+    "pubspec.yaml",
+    "test/review_schedule_test.dart"
+  ],
+  "content_note": "Full verified text/translation corpus not bundled; import valid licensed JSON."
+}
